@@ -14,6 +14,7 @@ A structured approach to assessing and improving how well your repository suppor
 |---------|-------|:--------:|
 | [v2 - Single Agent](./AI-Ready-Codebase-Maturity-Model-v2.md) | Single AI agent readiness | 81 |
 | [v3 - Multi-Agent](./AI-Ready-Codebase-Maturity-Model-v3.md) | Multi-agent orchestration & SDLC coverage | 117 |
+| [Advanced Practices](./Advanced-Practices-Addendum.md) | Production patterns & additional criteria | +36 |
 
 **Key Concepts:**
 - **5 Maturity Levels**: Initial → Managed → Standardized → Measured → Optimized
@@ -90,6 +91,32 @@ See [Maturity Model v3](./AI-Ready-Codebase-Maturity-Model-v3.md) for criteria s
 | [Criteria Reference](./AI-Ready-Codebase-Maturity-Model-v2.md#complete-criteria-reference) | All 81 single-agent criteria |
 | [Multi-Agent Patterns](./AI-Ready-Codebase-Maturity-Model-v3.md#multi-agent-workflow-patterns) | Sequential, Parallel, Swarm patterns |
 | [Governance Matrix](./GitHub-Code-Quality-Governance-Model.md#quick-reference-who-configures-what) | Who configures what |
+| [Quality Gates](./Advanced-Practices-Addendum.md#quality-gates-with-thresholds) | Threshold-based quality metrics |
+| [Pre-commit Stages](./Advanced-Practices-Addendum.md#multi-stage-pre-commit-hooks) | Multi-tier commit validation |
+
+---
+
+## Advanced Practices
+
+The [Advanced Practices Addendum](./Advanced-Practices-Addendum.md) documents patterns from production AI-native codebases:
+
+### Quality Gates with Thresholds
+Beyond pass/fail — quantitative limits like `as any` ≤30, file size ≤500 lines
+
+### Distributed Agent Documentation
+Per-directory CLAUDE.md files for context-specific agent guidance
+
+### Product Philosophy
+CORE-PRINCIPLES.md documenting **why** decisions are made
+
+### Multi-Stage Pre-commit
+Tiered hooks: blocking checks, warnings, auto-regeneration, reminders
+
+### Structured Onboarding
+Day-by-day guides with checklists for Week 1 productivity
+
+### Project CLI
+Custom CLI tools for standardized operations (`ferni deploy`, `ferni quality`)
 
 ---
 
